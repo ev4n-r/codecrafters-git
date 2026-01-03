@@ -22,6 +22,7 @@ impl Args {
                 }
                 Command::CatFile { flag }
             }
+            Some("hash-object") => Command::HashObject { flag: None },
             Some("init") => Command::Init,
             Some(other) => Command::Unknown(other.to_string()),
             None => Command::Unknown(String::new()),
